@@ -64,64 +64,85 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 ## 3.1 ATORES
 | *Ator* | *Descrição* |
 | ----------- | ----------- |
-| Instituição | Instituições de ensino. |
-| Estudante independente | Estudantes que não estão vinculados a uma instituição de ensino. |
-| Estudante dependente | Estudantes que estão vinculados a uma instituição de ensino. |
+| Órgão público | Prefeituras. |
+| ÚSUARIO COMUM | População em geral. |
+| Administrador | Administrador do sistema. |
 
 ## 3.2 REQUISITOS FUNCIONAIS
-|RF01-O sistema deve permitir o cadastro de conta institucional para acessar o sistema|
+|RF 01: O sistema deve permitir a captura de informação externas obtidas pelo 
+ mapeamento feito por drone|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF02-O sistema deve permitir o cadastro de conta estudantil para acessar o sistema|
+|RF 02: O sistema deve permitir que usuários sejam cadastrados, classificando-os como:
+usuário comum ou órgão público |
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF03-O sistema deve permitir a autenticação de conta institucional para acessar o sistema|
+|RF 03: O órgão público poderá avaliar os registros fotográficos, 
+submetidos ao sistema, das atividades realizadas pelos usuários |
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF04-O sistema deve permitir a autenticação de conta estudantil para acessar o sistema|
+|RF 04: O sistema permitirá ao órgão público o cadastro, 
+a edição e exclusão de eventos do sistema ( verificar os eventos) |
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF05-O sistema deve permitir o acesso de informações de desempenho dos alunos por meio da conta instituição contratante|
-| ---------------- |
-|*Prioridade:* ( x ) Desejável ( ) Essencial ( ) Importante|
-
-|RF06-O sistema deve permitir a contratação de conta institucional pela plataforma via Pix, boleto, e cartão de crédito|
-| ---------------- |
-|*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
-
-|RF07-O sistema deve permitir a contratação de conta estudantil pela plataforma via Pix, boleto, e cartão de crédito|
+|RF 05: O sistema deve permitir o cadastro do usuário comum solicitando os seguintes
+campos:
+NOME COMPLETO:
+CPF:
+EMAIL:
+ENDEREÇO:
+DATA NASCIMENTO:|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF08-O sistema deve permitir que sejam feitos relatórios estatísticos de desempenho estudantil por meio quiz|
+| RF 06: O sistema deve permitir a submissão de registros fotográficos do evento feitos pelo usuário.|
 | ---------------- |
-|*Prioridade:* ( ) Desejável ( ) Essencial ( x ) Importante|
+|*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RF 07: O sistema deve permitir o cadastro do órgão público solicitando os seguinte
+campos:
+RAZÃO SOCIAL:
+CNPJ:
+EMAIL:
+ENDEREÇO:|
+| ---------------- |
+|*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
 
 ## 3.3 REQUISITOS NÃO FUNCIONAIS
-|RNF01- O sistema deve operar via interface web|
+|RNFT 01: O sistema deve ser desenvolvido utilizando plataforma web para o órgão público
+ e versão mobile para usuário comum|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNF02- O sistema deve armazenar informações em banco de dados MySQL|
+|RNFT 02: O front-end da plataforma web deve ser desenvolvido em React, e o back-end em NodeJS|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNF03- O back-end do sistema deve ser desenvolvido em node.js|
+|RNFT 03: O sistema deve armazenar os dados em um banco de dados na nuvem (MongoDB atlas)|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNF04- O front-end do sistema deve ser desenvolvido em react|
+|RNF04- RNFT 04:  A interface deve ser agradável e de fácil utilização|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNF05- Todos os controles de interface devem ter um campo de ajuda associado|
+|RNFT 05: O sistema deve permitir autenticação do sistema com login e senha|
 | ---------------- |
-|*Prioridade:* ( x ) Desejável ( ) Essencial ( ) Importante|
+|*Prioridade:* (  ) Desejável ( x ) Essencial ( ) Importante|
+
+|RNFT 06: O sistema deve  permitir a redefinição de senha através do email cadastrado|
+| ---------------- |
+|*Prioridade:* (  ) Desejável ( x ) Essencial ( ) Importante|
+
+|RNFT 07: A versão mobile de ser desenvolvida utilizando React Native|
+| ---------------- |
+|*Prioridade:* (  ) Desejável ( x ) Essencial ( ) Importante|
+
 
 ## 3.4 REGRAS DE NEGÓCIO
 |RN01- O cliente terá 7 dias de teste gratuito para os recursos da plataforma|
