@@ -32,7 +32,7 @@ O preço final do produto irá passar por mais pesquisas para ser definido.
 
 
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
-**Especificação de Requisitos
+**Especificação de Requisitos**
 Engenharia de Sistema
 Análise de Requisitos
 Especificação de Sistema
