@@ -32,20 +32,20 @@ O preço final do produto irá passar por mais pesquisas para ser definido.
 
 
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
-Especificação de Requisitos
+**Especificação de Requisitos
 Engenharia de Sistema
 Análise de Requisitos
 Especificação de Sistema
-Projeto de Sistema
+**Projeto de Sistema
 Projeto Arquitetural
 Projeto de Interface
 Projeto Detalhado
-Programação (Codificação)
+**Programação (Codificação)
 Codificação
-Verificação e Integração (Verificação)
+**Verificação e Integração (Verificação)
 Teste de Unidade e Módulo
 Integração
-Manutenção e Evolução
+**Manutenção e Evolução
 
 ![alt text](https://github.com/pjuliaa/Imagens/blob/main/Trello.png)
 
@@ -166,12 +166,12 @@ ENDEREÇO:|
 ![alt text](https://github.com/JosieliCamargo/imagens/blob/main/use-case.png)
 
 # 5 REFERENCIAS
-1- https://www.markdownguide.org/cheat-sheet/
-2- https://icmcjunior.com.br/desenvolvimento-de-software/?gclid=Cj0KCQiA1NebBhDDARIsAANiDD0eufcjWG7SBogi0KMd4SzErzShQ4OMrSNF8PpKQ9TR6swdmnFNlwIaAv1tEALw_wcB
-3- https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NDkwNDk5OTA3OTUw/details
-4- https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NTUyMjg3OTkwMDgw/details
-5- https://classroom.google.com/c/NDg4NzAyMjA4NzY2/a/NTQ5NTI2MDMwMTgy/details
-6- https://classroom.google.com/c/NDg2ODQ4NTc0MTEw/m/MzYzNDM2MjE0MjY0/details
+ https://www.markdownguide.org/cheat-sheet/
+ https://icmcjunior.com.br/desenvolvimento-de-software/?gclid=Cj0KCQiA1NebBhDDARIsAANiDD0eufcjWG7SBogi0KMd4SzErzShQ4OMrSNF8PpKQ9TR6swdmnFNlwIaAv1tEALw_wcB
+ https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NDkwNDk5OTA3OTUw/details
+ https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NTUyMjg3OTkwMDgw/details
+ https://classroom.google.com/c/NDg4NzAyMjA4NzY2/a/NTQ5NTI2MDMwMTgy/details
+ https://classroom.google.com/c/NDg2ODQ4NTc0MTEw/m/MzYzNDM2MjE0MjY0/details
 
 
 
