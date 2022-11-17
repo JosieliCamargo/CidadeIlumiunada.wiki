@@ -159,6 +159,12 @@ ENDEREÇO:|
 
 # 5 REFERENCIAS
 1- https://www.markdownguide.org/cheat-sheet/
+2-https://icmcjunior.com.br/desenvolvimento-de-software/?gclid=Cj0KCQiA1NebBhDDARIsAANiDD0eufcjWG7SBogi0KMd4SzErzShQ4OMrSNF8PpKQ9TR6swdmnFNlwIaAv1tEALw_wcB
+3-https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NDkwNDk5OTA3OTUw/details
+4-https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NTUyMjg3OTkwMDgw/details
+5-https://classroom.google.com/c/NDg4NzAyMjA4NzY2/a/NTQ5NTI2MDMwMTgy/details
+6-https://classroom.google.com/c/NDg2ODQ4NTc0MTEw/m/MzYzNDM2MjE0MjY0/details
+
 
 
 
