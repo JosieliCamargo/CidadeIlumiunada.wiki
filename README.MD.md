@@ -33,19 +33,19 @@ O preço final do produto irá passar por mais pesquisas para ser definido.
 
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
 **Especificação de Requisitos**
-Engenharia de Sistema
-Análise de Requisitos
-Especificação de Sistema
+|Engenharia de Sistema|
+|Análise de Requisitos|
+|Especificação de Sistema|
 **Projeto de Sistema
-Projeto Arquitetural
-Projeto de Interface
-Projeto Detalhado
-**Programação (Codificação)
-Codificação
-**Verificação e Integração (Verificação)
-Teste de Unidade e Módulo
-Integração
-**Manutenção e Evolução
+|Projeto Arquitetural|
+|Projeto de Interface|
+|Projeto Detalhado|
+**Programação (Codificação)**
+|Codificação|
+**Verificação e Integração (Verificação)**
+|Teste de Unidade e Módulo|
+|Integração|
+**Manutenção e Evolução**
 
 ![alt text](https://github.com/pjuliaa/Imagens/blob/main/Trello.png)
 
@@ -154,10 +154,10 @@ ENDEREÇO:|
 |O mapeamento será feito através de drones.|
 |                   |
 |O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo.| 
-|                    |
+|                   |
 |Tratamento dos dados|
 |                   |
-|Segurança de dados|
+|Segurança de dados |
 
 
 
