@@ -9,12 +9,10 @@ O projeto Cidade Iluminada nasceu com a visão de aprimorar o progresso da ilumi
 | * Não é de hoje que a segurança é uma preocupação de todos, quem não se sente inseguro em passar por vias com pouca iluminação? , ou pior, sem nenhuma iluminação ?
 Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de análise e desenvolvimento de sistemas da faculdade Cesusc, criaram o projeto Cidade Iluminada. Este projeto foi idealizado para o aperfeiçoamento das questões de segurança e expansão de cidades inteligentes.*|
  
-| ----------- | ----------- |
-| *Que afeta...* | Estudantes que buscam a aprovação em concursos, vestibulares, outros processos seletivos e pessoas que visam aprimorar suas técnicas de estudos e otimizar seu aprendizado. |
-| *O impacto disto é...*| Facilitar a jornada do estudante e levá-lo ao seu objetivo, como aumentar o desempenho de estudos e conseguir a aprovação em processos seletivos. |
-| *A solução seria...* | Criar uma plataforma que direcione o(a) estudante ao método de estudos personalizado mais eficaz, auxiliar na organização de matérias e conteúdos por período de tempo, ciclar intervalos de estudo, lembrar o estudante de afazeres e das datas importantes e aumentar o foco em atividades selecionadas. |
-
 ## 1.2 BUSINESS MODEL CANVAS
+
+![alt text](![alt text](https://github.com/pjuliaa/Imagens/blob/main/Captura%20de%20tela%202022-11-16%20220722.png))
+
 
 
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
