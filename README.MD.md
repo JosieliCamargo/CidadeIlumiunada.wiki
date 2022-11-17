@@ -9,7 +9,8 @@ Bem Vindo ao Projeto Cidade Iluminada
 1.1 Motivação:  Não é de hoje que a segurança é uma preocupação de todos, quem não se sente inseguro em passar por vias com pouca iluminação? , ou pior, sem nenhuma iluminação ?
 Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de análise e desenvolvimento de sistemas da faculdade Cesusc, criaram o projeto Cidade Iluminada. Este projeto foi idealizado para o aperfeiçoamento das questões de segurança e expansão de cidades inteligentes. 
 
-1.2 Business Model Canvas: 
+1.2 Business Model Canvas:
+![imagem modelo de negocio canva](https://www.canva.com/design/DAFSNAyN11g/TN9kYgjdYBtjuPbcde2xuw/view?utm_content=DAFSNAyN11g&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink).
 
 Segmento de Clientes: Órgãos públicos, população em geral.
 
