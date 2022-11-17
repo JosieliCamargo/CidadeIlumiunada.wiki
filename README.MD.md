@@ -8,8 +8,8 @@ O projeto Cidade Iluminada nasceu com a visão de aprimorar o progresso da ilumi
 
 
 ## 1.1 MOTIVAÇÃO
-| * Não é de hoje que a segurança é uma preocupação de todos, quem não se sente inseguro em passar por vias com pouca iluminação? , ou pior, sem nenhuma iluminação ?
-Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de análise e desenvolvimento de sistemas da faculdade Cesusc, criaram o projeto Cidade Iluminada. Este projeto foi idealizado para o aperfeiçoamento das questões de segurança e expansão de cidades inteligentes.*|
+ Não é de hoje que a segurança é uma preocupação de todos, quem não se sente inseguro em passar por vias com pouca iluminação? , ou pior, sem nenhuma iluminação ?
+Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de análise e desenvolvimento de sistemas da faculdade Cesusc, criaram o projeto Cidade Iluminada. Este projeto foi idealizado para o aperfeiçoamento das questões de segurança e expansão de cidades inteligentes.
  
 ## 1.2 BUSINESS MODEL CANVAS
 
@@ -156,19 +156,19 @@ ENDEREÇO:|
 
 
 ## 3.4 REGRAS DE NEGÓCIO
-|O software  somente será entregue ao órgão público que realizar o pagamento.|
-|                  |
-|Serão aceitos pagamentos em dinheiro, cartões de crédito, cartão de débito.|
-|                   |
-|As informações serão atualizadas semanalmente para o órgão público.|
-|                   |
-|O mapeamento será feito através de drones.|
-|                   |
-|O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo.| 
-|                   |
-|Tratamento dos dados|
-|                   |
-|Segurança de dados |
+O software  somente será entregue ao órgão público que realizar o pagamento.
+             
+Serão aceitos pagamentos em dinheiro, cartões de crédito, cartão de débito.
+
+As informações serão atualizadas semanalmente para o órgão público.
+                   
+O mapeamento será feito através de drones.
+                   
+O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo.
+                
+Tratamento dos dados
+                  
+Segurança de dados 
 
 
 
