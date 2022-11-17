@@ -18,7 +18,7 @@ Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de a
 
 
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
-·O propósito da aplicação é desenvolver um sistema intuitivo rápido e de fácil acesso , seu código será proprietário. O software será ratificado em duas partes, uma plataforma web para o órgão público se cadastrar e ter acesso às informações, já o usuário comum além da plataforma web terá disponível um aplicativo mobile. 
+ O propósito da aplicação é desenvolver um sistema intuitivo rápido e de fácil acesso , seu código será proprietário. O software será ratificado em duas partes, uma plataforma web para o órgão público se cadastrar e ter acesso às informações, já o usuário comum além da plataforma web terá disponível um aplicativo mobile. 
 
 A perspectiva do usuário comum é ter acesso a uma plataforma de acesso rápido e fácil, onde ele possa obter informações da rede elétrica, solicitar novos pontos de iluminação e também relatar problemas na rede. 
 
@@ -145,13 +145,21 @@ ENDEREÇO:|
 
 
 ## 3.4 REGRAS DE NEGÓCIO
-|RN01- O cliente terá 7 dias de teste gratuito para os recursos da plataforma|
+|O software  somente será entregue ao órgão público que realizar o pagamento.|
 | ---------------- |
-|*Prioridade:* ( x ) Desejável ( ) Essencial ( ) Importante|
+|Serão aceitos pagamentos em dinheiro, cartões de crédito, cartão de débito.|
+| ---------------- |
+|As informações serão atualizadas semanalmente para o órgão público.|
+| ---------------- |
+|O mapeamento será feito através de drones.|
+| ---------------- |
+|O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo.| 
+| ---------------- |
+|Tratamento dos dados|
+| ---------------- |
+|Securidade de dados|
 
-|RN02- O estudante deverá efetuar o quiz para acessar o conteúdo da plataforma|
-| ---------------- |
-|*Prioridade:* ( x ) Desejável ( ) Essencial ( ) Importante|
+
 
 
 # 4 DIAGRAMAS DE CASOS DE USO
@@ -159,11 +167,11 @@ ENDEREÇO:|
 
 # 5 REFERENCIAS
 1- https://www.markdownguide.org/cheat-sheet/
-2-https://icmcjunior.com.br/desenvolvimento-de-software/?gclid=Cj0KCQiA1NebBhDDARIsAANiDD0eufcjWG7SBogi0KMd4SzErzShQ4OMrSNF8PpKQ9TR6swdmnFNlwIaAv1tEALw_wcB
-3-https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NDkwNDk5OTA3OTUw/details
-4-https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NTUyMjg3OTkwMDgw/details
-5-https://classroom.google.com/c/NDg4NzAyMjA4NzY2/a/NTQ5NTI2MDMwMTgy/details
-6-https://classroom.google.com/c/NDg2ODQ4NTc0MTEw/m/MzYzNDM2MjE0MjY0/details
+2- https://icmcjunior.com.br/desenvolvimento-de-software/?gclid=Cj0KCQiA1NebBhDDARIsAANiDD0eufcjWG7SBogi0KMd4SzErzShQ4OMrSNF8PpKQ9TR6swdmnFNlwIaAv1tEALw_wcB
+3- https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NDkwNDk5OTA3OTUw/details
+4- https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NTUyMjg3OTkwMDgw/details
+5- https://classroom.google.com/c/NDg4NzAyMjA4NzY2/a/NTQ5NTI2MDMwMTgy/details
+6- https://classroom.google.com/c/NDg2ODQ4NTc0MTEw/m/MzYzNDM2MjE0MjY0/details
 
 
 
