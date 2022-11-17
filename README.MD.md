@@ -155,7 +155,7 @@ ENDEREÇO:|
 
 
 # 4 DIAGRAMAS DE CASOS DE USO
-![alt text](https://github.com/pjuliaa/Imagens/blob/main/Captura%20de%20tela%202022-11-16%20220722.png)
+![alt text](https://github.com/JosieliCamargo/imagens/blob/main/use-case.png)
 
 # 5 REFERENCIAS
 1- https://www.markdownguide.org/cheat-sheet/
