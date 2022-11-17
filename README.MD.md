@@ -1,3 +1,5 @@
+Bem Vindo ao Projeto Cidade Iluminada 
+
 # 1  INTRODUÇÃO
 O projeto Cidade Iluminada nasceu com a visão de aprimorar o progresso da iluminação pública, trazendo à melhoria da qualidade de vida dos cidadãos, além de fortalecer a conexão dos usuários com os administradores da rede pública. 
   Os usuários têm um papel de grande valia, pois irão enviar  feedbacks do serviço e também especificar pontos na cidade que não têm ou  precisam de iluminação. 
@@ -16,10 +18,35 @@ Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de a
 
 
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
-· É proposto o desenvolvimento de um sistema de estudos, que vai organizar as disciplinas e conteúdos estudados, a estudar e a revisar, criar cronogramas, atividades e simulados personalizados e unificar a organização dos estudos. O objetivo do sistema é tonar mais rápido o processo de estudo e garantir menos desgaste do aluno até o alcance dos objetivos, ao mesmo tempo possibilitar melhor controle das de desempenho por parte do estudante e/ou da instituição. Deverão ser gerados os seguintes relatórios: desempenho de estudo por conteúdo e disciplina, que serão analisados por meio de atividades, simulados e quizes. O sistema deverá permitir o acesso de informações de desempenho dos alunos às respectivas instituições vinculadas. Após a contratação da plataforma, o cliente possui 7 dias para teste gratuito.
+·O propósito da aplicação é desenvolver um sistema intuitivo rápido e de fácil acesso , seu código será proprietário. O software será ratificado em duas partes, uma plataforma web para o órgão público se cadastrar e ter acesso às informações, já o usuário comum além da plataforma web terá disponível um aplicativo mobile. 
+
+A perspectiva do usuário comum é ter acesso a uma plataforma de acesso rápido e fácil, onde ele possa obter informações da rede elétrica, solicitar novos pontos de iluminação e também relatar problemas na rede. 
+
+A perspectiva do órgão público é ter acesso a informações tais como qualidade do serviço e pontos de iluminação que estejam com problema ou até mesmo sem luz em tempo real através de um mapa da cidade. 
+
+Este projeto é uma inspiração para melhoria da iluminação pública nas cidades, nota se que há uma demora significativa na solicitação de pontos de iluminação, e também na resolução de problemas voltados a relatos de falta de luz . Pontos que possuem postes estragados ou até mesmo não possuem iluminação. Pensando em viabilizar uma informação rápida e precisa para o órgão responsável através do mapeamento da cidade, pautando todos os pontos com a iluminação. 
+É possível  dessa forma também ter acesso a pontos com baixa iluminação através de sensores de luz. 
+
+Pelo número de integrantes ser pequeno inicialmente o ambiente de trabalho será home office com reuniões semanais, podendo conter 2 ou 3 reuniões presenciais para ajustes. 
+O preço final do produto irá passar por mais pesquisas para ser definido. 
 
 
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
+Especificação de Requisitos
+Engenharia de Sistema
+Análise de Requisitos
+Especificação de Sistema
+Projeto de Sistema
+Projeto Arquitetural
+Projeto de Interface
+Projeto Detalhado
+Programação (Codificação)
+Codificação
+Verificação e Integração (Verificação)
+Teste de Unidade e Módulo
+Integração
+Manutenção e Evolução
+
 ![alt text](https://github.com/pjuliaa/Imagens/blob/main/Trello.png)
 
 # 3 ESPECIFICAÇÃO DE REQUISITOS
