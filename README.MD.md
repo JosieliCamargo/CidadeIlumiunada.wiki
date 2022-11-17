@@ -33,18 +33,31 @@ O preço final do produto irá passar por mais pesquisas para ser definido.
 
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
 **Especificação de Requisitos**
->Engenharia de Sistema <
->Análise de Requisitos<   
->Especificação de Sistema<
+
+Engenharia de Sistema 
+
+Análise de Requisitos 
+ 
+Especificação de Sistema
+
 **Projeto de Sistema
-|Projeto Arquitetural|
-|Projeto de Interface|
-|Projeto Detalhado|
+
+Projeto Arquitetural
+
+Projeto de Interface
+
+Projeto Detalhado
+
 **Programação (Codificação)**
+
 |Codificação|
+
 **Verificação e Integração (Verificação)**
-|Teste de Unidade e Módulo|
-|Integração|
+
+Teste de Unidade e Módulo
+
+Integração
+
 **Manutenção e Evolução**
 
 ![alt text](https://github.com/pjuliaa/Imagens/blob/main/Trello.png)
