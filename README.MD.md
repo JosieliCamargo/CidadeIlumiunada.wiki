@@ -146,18 +146,18 @@ ENDEREÇO:|
 
 ## 3.4 REGRAS DE NEGÓCIO
 |O software  somente será entregue ao órgão público que realizar o pagamento.|
-| ---------------- |
+|                  |
 |Serão aceitos pagamentos em dinheiro, cartões de crédito, cartão de débito.|
-| ---------------- |
+|                   |
 |As informações serão atualizadas semanalmente para o órgão público.|
-| ---------------- |
+|                   |
 |O mapeamento será feito através de drones.|
-| ---------------- |
+|                   |
 |O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo.| 
-| ---------------- |
+|                    |
 |Tratamento dos dados|
 |                   |
-|Securidade de dados|
+|Segurança de dados|
 
 
 
