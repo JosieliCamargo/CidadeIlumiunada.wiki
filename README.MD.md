@@ -1,4 +1,4 @@
-![](https://www.canva.com/design/DAFSNAyN11g/TN9kYgjdYBtjuPbcde2xuw/view?mode=prototype)Bem Vindo ao Projeto Cidade Iluminada 
+Bem Vindo ao Projeto Cidade Iluminada 
 
 # 1. Introdução:
   O projeto Cidade Iluminada nasceu com a visão de aprimorar o progresso da iluminação pública, trazendo à melhoria da qualidade de vida dos cidadãos, além de fortalecer a conexão dos usuários com os administradores da rede pública. 
@@ -11,7 +11,7 @@ Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de a
 
 1.2 Business Model Canvas:
 
-![imagem model canvas](https://www.canva.com/design/DAFSNAyN11g/TN9kYgjdYBtjuPbcde2xuw/view?mode=prototype).
+![imagem model canvas](file:///C:/Users/josie/Downloads/1.jpg).
 
 Segmento de Clientes: Órgãos públicos, população em geral.
 
