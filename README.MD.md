@@ -40,7 +40,7 @@ Análise de Requisitos
  
 Especificação de Sistema
 
-**Projeto de Sistema
+**Projeto de Sistema**
 
 Projeto Arquitetural
 
@@ -50,7 +50,7 @@ Projeto Detalhado
 
 **Programação (Codificação)**
 
-|Codificação|
+Codificação
 
 **Verificação e Integração (Verificação)**
 
