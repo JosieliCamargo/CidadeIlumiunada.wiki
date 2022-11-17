@@ -11,7 +11,7 @@ Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de a
 
 1.2 Business Model Canvas:
 
-![imagem model canvas](file:///C:/Users/josie/Downloads/1.jpg).
+![imagem model canvas](https://github.com/JosieliCamargo/imagens/blob/main/1.png).
 
 Segmento de Clientes: Órgãos públicos, população em geral.
 
