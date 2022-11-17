@@ -10,7 +10,7 @@ Bem Vindo ao Projeto Cidade Iluminada
 Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de análise e desenvolvimento de sistemas da faculdade Cesusc, criaram o projeto Cidade Iluminada. Este projeto foi idealizado para o aperfeiçoamento das questões de segurança e expansão de cidades inteligentes. 
 
 1.2 Business Model Canvas:
-![imagem modelo de negocio canva](https://www.canva.com/design/DAFSNAyN11g/TN9kYgjdYBtjuPbcde2xuw/view?utm_content=DAFSNAyN11g&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink).
+![imagem modelo de negocio canva]("C:\Users\josie\OneDrive\Área de Trabalho\1.png").
 
 Segmento de Clientes: Órgãos públicos, população em geral.
 
