@@ -156,7 +156,7 @@ ENDEREÇO:|
 |O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo.| 
 | ---------------- |
 |Tratamento dos dados|
-| ---------------- |
+|                   |
 |Securidade de dados|
 
 
