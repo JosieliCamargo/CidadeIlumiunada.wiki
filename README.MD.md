@@ -11,7 +11,7 @@ Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de a
  
 ## 1.2 BUSINESS MODEL CANVAS
 
-![model canvas](https://github.com/pjuliaa/Imagens/blob/main/Captura%20de%20tela%202022-11-16%20220722.png)
+![modelcanvas](https://github.com/JosieliCamargo/imagens/blob/main/1.png)
 
 
 
