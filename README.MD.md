@@ -84,7 +84,7 @@ Codificação
 Verificação e Integração (Verificação)
 Teste de Unidade e Módulo
 Integração
-  Manutenção e Evolução
+ Manutenção e Evolução
 
 3. Especificação de Requisitos: Seção que descreve, de forma organizada os 
      itens que  caracterizam a finalidade de uso do sistema, divididos em: 
@@ -151,7 +151,13 @@ O mapeamento será feito através de drones.
 O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo. 
 Tratamento dos dados 
 Securidade de dados 
-4. Diagramas de Casos de Uso: Seção contendo a relação dos principais processos do sistema.  O diagrama deve ser pensado do ponto de vista do usuário usando o sistema, e deve  consistir em uma unidade funcional coerente. 
+4. Diagramas de Casos de Uso:
+
+![Modelcanvas]()
+
+
+
+ Seção contendo a relação dos principais processos do sistema.  O diagrama deve ser pensado do ponto de vista do usuário usando o sistema, e deve  consistir em uma unidade funcional coerente. 
 5. Referências: 
 https://icmcjunior.com.br/desenvolvimento-de-software/?gclid=Cj0KCQiA1NebBhDDARIsAANiDD0eufcjWG7SBogi0KMd4SzErzShQ4OMrSNF8PpKQ9TR6swdmnFNlwIaAv1tEALw_wcB
 https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NDkwNDk5OTA3OTUw/details
