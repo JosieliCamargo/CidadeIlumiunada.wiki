@@ -176,7 +176,10 @@ Segurança de dados
 # 4 DIAGRAMAS DE CASOS DE USO
 ![alt text](https://github.com/JosieliCamargo/imagens/blob/main/use-case.png)
 
-# 5 REFERENCIAS
+# 5 DIAGRAMA DE CLASSE 
+![diagramadeclasse](https://github.com/JosieliCamargo/CidadeIlumiunada/assets/102104926/8d71180b-cda2-41a0-922d-188496290737)
+
+# 6 REFERENCIAS
  https://www.markdownguide.org/cheat-sheet/
  https://icmcjunior.com.br/desenvolvimento-de-software/?gclid=Cj0KCQiA1NebBhDDARIsAANiDD0eufcjWG7SBogi0KMd4SzErzShQ4OMrSNF8PpKQ9TR6swdmnFNlwIaAv1tEALw_wcB
  https://classroom.google.com/c/NDg4NzAyMjA4NzY2/m/NDkwNDk5OTA3OTUw/details
